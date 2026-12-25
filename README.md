@@ -119,7 +119,9 @@ Starting points to try. Lower them if your phone lags or heats up.
 
 ## 🆕 What's New in v1.2
 
-- Bug fixes and stability improvements
+- 🐞 Fixed bugs from the previous version
+- ⚡ Smoother and more stable recording
+- 📱 For Android 7.0 and newer
 
 ## 🔐 Verify Your Download
 
